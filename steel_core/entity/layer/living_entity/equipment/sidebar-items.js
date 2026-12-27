@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["OFF_HAND_ACTIVE_ITEM_FLAG","USING_ITEM_FLAG"],"fn":["complete_using_item","does_emit_equip_event","equip_sound","handle_extra_items_created_on_use","has_infinite_materials","interact_living_entity_with_equippable","is_blocking","on_equipped_item_broken","tick_equipment","tick_kinetic_weapon","with_equipment_slot","with_equipment_slot_mut"]};
